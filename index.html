@@ -4280,8 +4280,13 @@
     mtTip.textContent = tipFor(currentKey || 'soluble', false);
   }
   mt.addEventListener('click', () => {
-    if (mt.classList.contains('playing')) stopMusic();
-    else startMusic();
+    if (mt.classList.contains('playing')) {
+      stopMusic();
+      try { localStorage.setItem('ds-music', 'off'); } catch (e) {}
+    } else {
+      startMusic();
+      try { localStorage.setItem('ds-music', 'on'); } catch (e) {}
+    }
   });
   // Autoplay engine. Browsers block audio without a user gesture and the
   // gesture allowance does NOT carry across navigations, so we retry on
@@ -4296,6 +4301,13 @@
     let armed = false;
     let wasPlayingBeforeHide = false;
     let userStopped = false;
+    // Once a visitor switches the music off, it stays off on every page.
+    // The toggle saves ds-music, the same setting atmosphere.js uses on the
+    // other pages. Read it fresh each time, because Back can restore this
+    // page from cache after the music was switched off somewhere else.
+    function visitorOff() {
+      try { return localStorage.getItem('ds-music') === 'off'; } catch (e) { return false; }
+    }
     // BFCache / tab-hide can pause the audio while leaving the
     // isPlaying flag stale. Resync before deciding to retry.
     function syncIsPlaying() {
@@ -4305,13 +4317,13 @@
     }
     function tryStart() {
       syncIsPlaying();
-      if (isPlaying || userStopped) return;
+      if (isPlaying || userStopped || visitorOff()) return;
       startMusic();
     }
     function onGesture(e) {
       const onToggle = e.target && e.target.closest && e.target.closest('.music-toggle');
       syncIsPlaying();
-      if (!isPlaying && !onToggle && !userStopped) startMusic();
+      if (!isPlaying && !onToggle && !userStopped && !visitorOff()) startMusic();
       disarmGesture();
     }
     function armGesture() {
@@ -4348,7 +4360,7 @@
       }
     }
     function resumeAfterShow() {
-      if (wasPlayingBeforeHide && !userStopped) {
+      if (wasPlayingBeforeHide && !userStopped && !visitorOff()) {
         wasPlayingBeforeHide = false;
         startMusic();
       }

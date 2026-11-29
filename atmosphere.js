@@ -248,13 +248,17 @@
     var armed = false;
     var wasPlayingBeforeHide = false;
     var userStopped = false;
-    // Remember an explicit "off" across page loads, so the music does not
-    // restart on every navigation once a visitor has silenced it.
-    try { userStopped = localStorage.getItem('ds-music') === 'off'; } catch (e) {}
-    function tryStart() { if (!mt.classList.contains('playing') && !userStopped) start(); }
+    // Once a visitor switches the music off, it stays off on every page
+    // (the homepage and bar pages save the same ds-music setting). Read it
+    // fresh each time, because Back can restore this page from cache after
+    // the music was switched off somewhere else.
+    function visitorOff() {
+      try { return localStorage.getItem('ds-music') === 'off'; } catch (e) { return false; }
+    }
+    function tryStart() { if (!mt.classList.contains('playing') && !userStopped && !visitorOff()) start(); }
     function onGesture(e) {
       var onToggle = e.target && e.target.closest && e.target.closest('.atmo-music');
-      if (!mt.classList.contains('playing') && !onToggle && !userStopped) start();
+      if (!mt.classList.contains('playing') && !onToggle && !userStopped && !visitorOff()) start();
       disarmGesture();
     }
     function armGesture() {
@@ -279,7 +283,7 @@
       }
     }
     function resumeAfterShow() {
-      if (wasPlayingBeforeHide && !userStopped) {
+      if (wasPlayingBeforeHide && !userStopped && !visitorOff()) {
         wasPlayingBeforeHide = false;
         start();
       }

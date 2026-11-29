@@ -3747,8 +3747,13 @@
     mtTip.textContent = '点一下播放 · 背景';
   }
   mt.addEventListener('click', () => {
-    if (isPlaying) stopMusic();
-    else startMusic();
+    if (isPlaying) {
+      stopMusic();
+      try { localStorage.setItem('ds-music', 'off'); } catch (e) {}
+    } else {
+      startMusic();
+      try { localStorage.setItem('ds-music', 'on'); } catch (e) {}
+    }
   });
   // Autoplay engine + pause-on-tab-hidden. See landing/index.html for
   // the full reasoning. Pauses when the tab is hidden (user switched
@@ -3759,14 +3764,21 @@
     let armed = false;
     let wasPlayingBeforeHide = false;
     let userStopped = false;
+    // Once a visitor switches the music off, it stays off on every page.
+    // The toggle saves ds-music, the same setting atmosphere.js uses on the
+    // other pages. Read it fresh each time, because Back can restore this
+    // page from cache after the music was switched off somewhere else.
+    function visitorOff() {
+      try { return localStorage.getItem('ds-music') === 'off'; } catch (e) { return false; }
+    }
     function syncIsPlaying() {
       if (currentKey && audios[currentKey] && audios[currentKey].paused) isPlaying = false;
     }
-    function tryStart() { syncIsPlaying(); if (!isPlaying && !userStopped) startMusic(); }
+    function tryStart() { syncIsPlaying(); if (!isPlaying && !userStopped && !visitorOff()) startMusic(); }
     function onGesture(e) {
       const onToggle = e.target && e.target.closest && e.target.closest('.music-toggle');
       syncIsPlaying();
-      if (!isPlaying && !onToggle && !userStopped) startMusic();
+      if (!isPlaying && !onToggle && !userStopped && !visitorOff()) startMusic();
       disarmGesture();
     }
     function armGesture() {
@@ -3793,7 +3805,7 @@
       }
     }
     function resumeAfterShow() {
-      if (wasPlayingBeforeHide && !userStopped) {
+      if (wasPlayingBeforeHide && !userStopped && !visitorOff()) {
         wasPlayingBeforeHide = false;
         startMusic();
       }
@@ -3867,8 +3879,8 @@
       for (let i = 0; i < rows.length; i += 2) {
         if (+rows[i].dataset.d === today) {
           const t = rows[i+1].textContent.trim();
-          if (t.toLowerCase() === 'closed') return { open: false };
-          const [s, e] = t.split(' to ').map(x => x.trim());
+          if (t.toLowerCase() === 'closed' || t === '休息') return { open: false };
+          const [s, e] = t.split(/\s*(?:to|至)\s*/).map(x => x.trim());
           return { open: true, s, e };
         }
       }
