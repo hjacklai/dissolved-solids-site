@@ -75,7 +75,7 @@
     // dissolved-state pages to Dissolved Solids'. Sub-pages set
     // data-state once and don't flip mid-session, so we just read it.
     const state = document.documentElement.dataset.state || 'soluble';
-    const waNumber = state === 'dissolved' ? '601140087607' : '601116828651';
+    const waNumber = state === 'dissolved' ? '601140087607' : '60166176955';
     const igHandle = state === 'dissolved' ? 'dissolvedsolids.kl' : 'solublesolids.kl';
     const floats = document.createElement('div');
     floats.className = 'atmo-floats';

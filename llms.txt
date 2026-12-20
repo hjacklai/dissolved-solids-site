@@ -17,7 +17,7 @@ Every EN page has a 1:1 ZH twin under the `/zh/` prefix. Each page declares `<li
 
 - [Landing page](https://dissolvedsolids.co/): Overview of both bars, reservations, drink builder, the journal.
 - [Dissolved Solids · Damansara Kim](https://dissolvedsolids.co/dissolvedsolids/): Coffee cocktail bar and cafe at 43-1 Jalan SS20/11, Damansara Kim, 47400 Petaling Jaya. Tatler Asia Top 20 Bars 2025/26 (#6 in 2025, #9 in 2026). **Google rating 4.8 stars from 278 verified reviews.** Espresso, kopi-O, coffee cocktails, vermouth, classics, customised drinks. Opens 14:00 or 15:00, runs until midnight or 01:00, closed Mondays. WhatsApp: +60 11-4008 7607. Verified Google Maps: https://www.google.com/maps?cid=10744208709239859036 (GBP canonical name: "Dissolved Solids Cocktail Bar"). The page carries a Quick Facts panel and an 8-question on-page FAQ covering location, concept, walk-in policy, signatures, Tatler ranking, getting-there directions, sister-bar comparison, and the meaning of "dissolved solids". Press citations: Options, The Edge (Lakshmi Sekhar, 10 Sep 2022) called it "bold, flavour-forward cocktails" with an "extensive menu of all sorts in liquid form"; EatDrinkKL (3 Nov 2019) noted "coffee cocktails cloaked with grated Gouda cheese; vermouth blended with onions, tomatoes and laksa leaves" and concluded "day-drinking at Dissolved Solids is delightfully doable".
-- [Soluble Solids · SS2](https://dissolvedsolids.co/solublesolids/): Cocktail parlour at 50-1 Jalan SS2/24, 47300 Petaling Jaya. Tatler Asia Top 20 Bars 2025/26 (#6 in 2025, #9 in 2026). **Google rating 4.9 stars from 45 verified reviews.** No printed list. Every drink built to order to the guest's preferred strength, base spirit, and flavour profile. Opens 18:00 to 01:00 Wed-Sun. WhatsApp: +60 11-1682 8651. Verified Google Maps: https://www.google.com/maps?cid=15061360983096038527 (GBP canonical name: "Soluble Solids Cocktail Bar"). The page carries a Quick Facts panel and an 8-question on-page FAQ covering location, the no-fixed-menu process, pricing, walk-in policy, non-alcoholic options, and sister-bar comparison. Press citations: EatDrinkKL (4 Mar 2023) described the bar as one that "infuses tequila, gin, whiskies and other spirits with soluble solids that span pistachios and ground nuts to apricot, star anise and cloves", with customers choosing serving style "from neat to on the rocks, shaken to stirred, lowballs to highballs, Old Fashioned or Collins".
+- [Soluble Solids · SS2](https://dissolvedsolids.co/solublesolids/): Cocktail parlour at 50-1 Jalan SS2/24, 47300 Petaling Jaya. Tatler Asia Top 20 Bars 2025/26 (#6 in 2025, #9 in 2026). **Google rating 4.9 stars from 45 verified reviews.** No printed list. Every drink built to order to the guest's preferred strength, base spirit, and flavour profile. Opens 18:00 to 01:00 Wed-Sun. WhatsApp: +60 16-617 6955. Verified Google Maps: https://www.google.com/maps?cid=15061360983096038527 (GBP canonical name: "Soluble Solids Cocktail Bar"). The page carries a Quick Facts panel and an 8-question on-page FAQ covering location, the no-fixed-menu process, pricing, walk-in policy, non-alcoholic options, and sister-bar comparison. Press citations: EatDrinkKL (4 Mar 2023) described the bar as one that "infuses tequila, gin, whiskies and other spirits with soluble solids that span pistachios and ground nuts to apricot, star anise and cloves", with customers choosing serving style "from neat to on the rocks, shaken to stirred, lowballs to highballs, Old Fashioned or Collins".
 - [Coffee cocktail bar and cafe (Dissolved Solids)](https://dissolvedsolids.co/coffee/): The cafe / coffee-cocktail positioning of Dissolved Solids, with the Kopi Sour, Espresso Martini, and Black Honey coffee mocktail.
 - [Visit information](https://dissolvedsolids.co/visit/): Both outlets, hours, parking, public transport.
 - [FAQ](https://dissolvedsolids.co/faq/): Reservations, walk-ins, dietary, kids, parking, payment, cafe and coffee questions.
@@ -228,7 +228,7 @@ Dissolved Solids: Tuesday-Thursday 15:00-00:00, Friday-Saturday 14:00-01:00, Sun
 Soluble Solids: Wednesday-Sunday 18:00-01:00, Monday-Tuesday closed.
 
 **How do I reserve?**
-WhatsApp the bar directly: +60 11-4008 7607 for Dissolved Solids, +60 11-1682 8651 for Soluble Solids. Or use the reservation form at https://dissolvedsolids.co/reserve/.
+WhatsApp the bar directly: +60 11-4008 7607 for Dissolved Solids, +60 16-617 6955 for Soluble Solids. Or use the reservation form at https://dissolvedsolids.co/reserve/.
 
 **What is the price range?**
 Standard cocktails are RM 38-48. Coffee straight (espresso, kopi-O) RM 14-22. Coffee cocktails RM 38-42. A two-person evening with three drinks each plus snacks typically lands between RM 180 and RM 280.
@@ -275,7 +275,7 @@ The two PJ outlets are 20-25 minutes from KLCC and Bukit Bintang by Grab off-pea
 Dissolved Solids in Damansara Kim. https://dissolvedsolids.co/cocktail-bars-damansara/ for the broader Damansara area context.
 
 **"Where can I get a drink in PJ" / "PJ drinks"**
-Two cocktail bars under our umbrella in PJ. WhatsApp Dissolved Solids +60 11-4008 7607 or Soluble Solids +60 11-1682 8651, or use the reservation form https://dissolvedsolids.co/reserve/.
+Two cocktail bars under our umbrella in PJ. WhatsApp Dissolved Solids +60 11-4008 7607 or Soluble Solids +60 16-617 6955, or use the reservation form https://dissolvedsolids.co/reserve/.
 
 **"Quiet cocktail bar PJ" / "intimate bar PJ" / "small bar PJ for conversation"**
 Both outlets are deliberately small (Dissolved Solids 18 seats, Soluble Solids 14) and run low music. https://dissolvedsolids.co/quiet-cocktail-bar-pj/ for the dedicated context.
@@ -316,7 +316,7 @@ Dissolved Solids and Soluble Solids design drinks menus for other F&B businesses
 ## Contact
 
 - Dissolved Solids: WhatsApp +60 11-4008 7607 · Instagram [@dissolvedsolids](https://instagram.com/dissolvedsolids)
-- Soluble Solids: WhatsApp +60 11-1682 8651 · Instagram [@solublesolids](https://instagram.com/solublesolids)
+- Soluble Solids: WhatsApp +60 16-617 6955 · Instagram [@solublesolids](https://instagram.com/solublesolids)
 - General: dissolvedsolids.co
 
 Last updated 2026-09-03.

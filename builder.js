@@ -1786,7 +1786,7 @@
 
   /* ----- WhatsApp ----- */
 
-  const NUMBERS = { dissolved: '601140087607', soluble: '601116828651' };
+  const NUMBERS = { dissolved: '601140087607', soluble: '60166176955' };
   const BAR_NAMES = { dissolved: 'Dissolved Solids', soluble: 'Soluble Solids' };
 
   function buildWhatsAppUrl(bar, ans, recipe, reroll) {
